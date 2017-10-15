@@ -78,3 +78,20 @@ https://academy.realm.io/kr/posts/eric-maxwell-mvc-mvp-and-mvvm-on-android/(MVVM
 
 	-	사용하려 했다가 Realm 3.5에는 맞지않음
 	-	RealmAdapter만 사용. RealmItem의 autoUpdate(**소스코드 읽어보기!**\)
+
+
+###171015
+
+-	recording as background SpeechService  
+	https://stackoverflow.com/questions/34770881/running-bindservice-after-the-activity-is-destroyed
+
+	-	run even after activity destroy  
+		: start & bind activity
+
+	-	call activity again later
+
+		-	service exist check?
+
+		-	service queue 관리?
+
+	-	stop service on another activity
